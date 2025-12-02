@@ -1,0 +1,30 @@
+name: goldea_pos
+description: A simple POS and inventory system for Windows - Goldea POS
+publish_to: "none"
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  sqflite_common_ffi: ^2.3.2
+  path: ^1.9.0
+  intl: ^0.19.0
+
+  # مكتبة الطباعة الحرارية الصحيحة
+  esc_pos_printer: ^4.1.0
+  esc_pos_utils: ^1.1.0
+
+  # نافذة وندوز - تحكم كامل بالحجم والفول سكرين
+  window_manager: ^0.3.8
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
